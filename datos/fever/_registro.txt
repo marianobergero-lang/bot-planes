@@ -1,40 +1,40 @@
-2026-12-10 17:58 UTC
+2026-12-17 09:37 UTC
 Files: {"@page": "1", "@numpages": "0", "@pagesize": "100", "@total": "0", "@start": "0", "@end": "0", "@uri": "/Mediapartners/***/Catalogs/15532/Files", "@firstpageuri": "/Mediapartners/***/Catalogs/15532/Files?PageSize=100&Page=1", "@previouspageuri": "", "@nextpageuri": "", "@lastpageuri": "", "Files": []}
-Meta: {'@page': '1', '@numpages': '37', '@pagesize': '1000', '@total': '36322', '@start': '0', '@end': '0', '@uri': '/Mediapartners/***/Catalogs/15532/Items?PageSize=1000', '@firstpageuri': '/Mediapartners/***/Catalogs/15532/Items?PageSize=1000', '@previouspageuri': '', '@nextpageuri': '/Mediapartners/***/Catalogs/15532/Items?PageSize=1000&AfterId=MjMxNDIzNg==', '@lastpageuri': ''}
-Total: 36322 ítems
-barcelona: 203 planes
-madrid: 447 planes
-ibiza: 6 planes
-valencia: 41 planes
-berlin: 65 planes
-london: 251 planes
-amsterdam: 43 planes
-paris: 198 planes
-lisbon: 50 planes
+Meta: {'@page': '1', '@numpages': '37', '@pagesize': '1000', '@total': '36615', '@start': '0', '@end': '0', '@uri': '/Mediapartners/***/Catalogs/15532/Items?PageSize=1000', '@firstpageuri': '/Mediapartners/***/Catalogs/15532/Items?PageSize=1000', '@previouspageuri': '', '@nextpageuri': '/Mediapartners/***/Catalogs/15532/Items?PageSize=1000&AfterId=MjIyNzE3MA==', '@lastpageuri': ''}
+Total: 36615 ítems
+barcelona: 205 planes
+madrid: 483 planes
+ibiza: 4 planes
+valencia: 48 planes
+berlin: 67 planes
+london: 250 planes
+amsterdam: 39 planes
+paris: 201 planes
+lisbon: 52 planes
 porto: 35 planes
-rome: 43 planes
-milan: 39 planes
-munich: 59 planes
-hamburg: 84 planes
-vienna: 56 planes
-brussels: 45 planes
-prague: 8 planes
-budapest: 22 planes
+rome: 42 planes
+milan: 38 planes
+munich: 54 planes
+hamburg: 82 planes
+vienna: 55 planes
+brussels: 44 planes
+prague: 7 planes
+budapest: 20 planes
 stockholm: 19 planes
-buenos aires: 54 planes
-rio de janeiro: 33 planes
-sao paulo: 60 planes
-mexico city: 65 planes
-bogota: 39 planes
-santiago: 24 planes
-new york: 168 planes
-los angeles: 79 planes
-miami: 47 planes
-chicago: 64 planes
-toronto: 59 planes
+buenos aires: 48 planes
+rio de janeiro: 27 planes
+sao paulo: 62 planes
+mexico city: 72 planes
+bogota: 38 planes
+santiago: 25 planes
+new york: 186 planes
+los angeles: 80 planes
+miami: 45 planes
+chicago: 66 planes
+toronto: 58 planes
 montreal: 64 planes
-tokyo: 17 planes
-sydney: 46 planes
-melbourne: 63 planes
-turin: 36 planes
-Planes guardados: 2632
+tokyo: 15 planes
+sydney: 43 planes
+melbourne: 60 planes
+turin: 37 planes
+Planes guardados: 2671
